@@ -9,17 +9,22 @@ public class Main{
         double preco = sc.nextDouble();
         System.out.println("Digite a quantidade: ");
         int quantidade = sc.nextInt();
+        System.out.println(" Digite o desconto: ");
         double desconto = sc.nextDouble();
 
         double subtotal = quantidade * preco;
-        double total = subtotal - desconto;
 
-        System.out.println("Produto :" + produtos);
-        System.out.println("Subtotal : R$" + subtotal);
-        System.out.println("o valor final : R$" + total);
+        if (desconto > subtotal){
+            System.out.println("Desconto invaliodo; ");
+        }else {
+
+            double total = subtotal - desconto;
+
+            System.out.println("Produto :" + produtos);
+            System.out.println("Subtotal : R$" + subtotal);
+            System.out.println("o valor final : R$" + total);
 
 
-
-
+        }
     }
 }
